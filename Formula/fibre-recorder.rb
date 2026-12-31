@@ -2,8 +2,8 @@ class FibreRecorder < Formula
   desc "IPTV recorder for Fibre Tuner and other apps"
   homepage "https://github.com/ralph/fibre-recorder"
   license "Apache-2.0"
-  url "https://github.com/ralph/fibre-recorder/releases/download/v0.2.1/fibre-recorder_0.2.1_macos.tar.gz"
-  sha256 "4256c0135a9852779926973069609c4992de7cf2f04cab531e11dda4a1dca0b8"
+  url "https://github.com/ralph/fibre-recorder/releases/download/v0.3.0/fibre-recorder_0.3.0_macos.tar.gz"
+  sha256 "5f44f2f1a51f9a8e3d2c1b3d699b3c6b04ae12f54b53fda49dd8d35605f90d4e"
 
   depends_on "ffmpeg"
   depends_on :macos
